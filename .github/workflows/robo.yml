@@ -1,22 +1,29 @@
 name: Robo CustomsFlow
 
 on:
+  # Disparo principal: Google Apps Script assim que chega e-mail (workflow_dispatch).
+  # Reserva: 1 vez por dia util, 17:17 de Brasilia, pega qualquer e-mail que tenha escapado.
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 20 * * 1-5"
   workflow_dispatch: {}
 
 permissions:
   contents: write
+
+# Evita duas execucoes ao mesmo tempo (ex.: dois e-mails seguidos)
+concurrency:
+  group: robo-customsflow
+  cancel-in-progress: false
 
 jobs:
   processar:
     runs-on: ubuntu-latest
     steps:
       - name: Baixar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: "pip"
