@@ -1,7 +1,36 @@
 {
-  "total_processadas": 208,
+  "total_processadas": 212,
   "total_erros": 4,
   "execucoes": [
+    {
+      "data_hora": "2026-12-16 12:49:48 UTC",
+      "processadas": [
+        {
+          "arquivo": "Invoice_PMT260643.pdf",
+          "remetente": "a***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: INDIA; 2 pagina(s); !! campo 'Country of Export' NAO encontrado; observacao da madeira incluida"
+        },
+        {
+          "arquivo": "Invoice_PMT260642.pdf",
+          "remetente": "a***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: INDIA; 2 pagina(s); !! campo 'Country of Export' NAO encontrado; observacao da madeira incluida"
+        },
+        {
+          "arquivo": "Invoice_PMT260641.pdf",
+          "remetente": "a***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: INDIA; 2 pagina(s); !! campo 'Country of Export' NAO encontrado; observacao da madeira incluida"
+        },
+        {
+          "arquivo": "Invoice_PMT260644.pdf",
+          "remetente": "a***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: OUTRO (remocao simples); 2 pagina(s); campo removido"
+        }
+      ]
+    },
     {
       "data_hora": "2026-12-16 12:44:53 UTC",
       "processadas": [
