@@ -129,6 +129,7 @@ tr:last-child td{border-bottom:0}
 
 // Arquivo JSON que o robô gera a cada execução.
 const DATA_URL = 'dados.json';
+const DATA_URL_VW = 'dados_vw.json';  // robô VW (double check BL x fatura)
 
 // Clientes do menu. "match" = pedaços do e-mail do remetente que identificam o cliente.
 const CLIENTES = [
@@ -143,6 +144,7 @@ const REMETENTES = {
 };
 
 const AUTOMACOES = [
+  { nome:'Double check BL x Fatura (FBU VW)', desc:'Confere draft/BL contra a fatura comercial e responde ao FBU com erros e alertas.', no_hub:true },
   { nome:'Ajuste de fatura por destino', desc:'Edita a invoice em PDF conforme o país de destino e devolve por e-mail.', no_hub:true },
   { nome:'Conferência de documentos',    desc:'Confere Invoice, Certificado de Origem e Extrato da DUE.', no_hub:false },
   { nome:'Leitura de faturas (OCR)',      desc:'Extrai número, valor DAP e moeda de faturas escaneadas.', no_hub:false },
@@ -201,6 +203,11 @@ async function carregar(){
     const resp = await fetch(DATA_URL + '?t=' + Date.now());
     if(!resp.ok) throw new Error(resp.status);
     REGISTROS = achata(await resp.json());
+    // conferencias do robo da VW (double check BL x fatura) — arquivo separado
+    try{
+      const rv = await fetch(DATA_URL_VW + '?t=' + Date.now());
+      if(rv.ok) REGISTROS = REGISTROS.concat(achata(await rv.json()));
+    }catch(e){}
   }catch(e){
     DEMO = true;
     REGISTROS = demo();

@@ -1,0 +1,327 @@
+{
+ "total_conferencias": 29,
+ "total_erros": 34,
+ "total_alertas": 66,
+ "execucoes": [
+  {
+   "data_hora": "2026-12-17T17:23:25.514810-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - St Maarten",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T14:27:12.848678-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Argentina",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T13:00:41.361588-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - St Maarten",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T11:27:03.457472-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - St Maarten",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:32.703311-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Venezuela",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 7 alerta(s) - parcial"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:29.338168-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Venezuela",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:25.664258-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - St Maarten",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "4 erro(s), 6 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:22.040537-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Rep. Dominicana",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 6 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:18.304294-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Peru",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:14.514329-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Peru",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "4 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:10.669137-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Panamá",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 6 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:06.828346-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - México",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:52:02.834382-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - México",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 3 alerta(s) - parcial"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:58.373735-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Honduras",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:54.613176-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Guatemala",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:50.877216-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Equador",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:47.234703-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - El Salvador",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 8 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:43.238548-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Curaçao",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 2 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:39.846055-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Costa Rica",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:35.866438-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Colômbia",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:31.109664-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Colômbia",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:26.223038-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Chile",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 3 alerta(s) - parcial"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:22.301428-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Aruba",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:18.638953-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Argentina",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "8 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:14.299824-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Argentina",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:10.618068-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Argentina",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 1 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:51:01.048663-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Argentina",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:50:55.814175-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - ARG",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "2 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-17T06:50:43.179775-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - FBU",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 4 alerta(s)"
+    }
+   ]
+  }
+ ],
+ "atualizado": "2026-12-17T17:23:26.599664-03:00"
+}
