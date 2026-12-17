@@ -35,7 +35,8 @@ from email import message_from_bytes
 from email.message import EmailMessage
 from email.utils import parseaddr
 
-from ajustar_faturas import process
+from ajustar_faturas import process, find_country_export_field, find_wood_note_anchor, is_india
+import pdfplumber
 
 IMAP_SERVER = "imap.gmail.com"
 SMTP_SERVER = "smtp.gmail.com"
@@ -101,6 +102,22 @@ def extrair_pdfs_do_anexo(nome_arquivo, conteudo):
         return pdfs
 
     return []
+
+
+def eh_fatura_volvo(caminho):
+    """So considera fatura Volvo o PDF que tem o campo 'Country of Export' na 1a
+    pagina, ou fatura da India com a ancora da observacao da madeira (2461XX.).
+    Qualquer outro PDF e ignorado: sem resposta e o e-mail fica nao lido."""
+    try:
+        with pdfplumber.open(caminho) as pdf:
+            if find_country_export_field(pdf.pages[0]) is not None:
+                return True
+            # faturas da India: algumas vem sem o campo, mas tem a ancora da observacao da madeira
+            if is_india(pdf.pages[0].extract_text() or ""):
+                return any(find_wood_note_anchor(p) for p in pdf.pages)
+            return False
+    except Exception:
+        return False
 
 
 def enviar_resposta(email_addr, senha, msg_original, arquivos_processados, assunto_resp, corpo_resp):
@@ -218,6 +235,7 @@ def main():
 
             anexos_processados = []
             houve_pdf = False
+            erros_msg = 0
 
             for parte in msg.walk():
                 nome_anexo = parte.get_filename()
@@ -233,6 +251,10 @@ def main():
                     caminho_entrada = os.path.join("/tmp", nome_arquivo)
                     with open(caminho_entrada, "wb") as f:
                         f.write(conteudo_original)
+
+                    if not eh_fatura_volvo(caminho_entrada):
+                        print(f"Ignorado (nao e fatura Volvo): {nome_arquivo}")
+                        continue
 
                     nome_saida = nome_arquivo
                     caminho_saida = os.path.join("/tmp", "ajustada_" + nome_arquivo)
@@ -251,6 +273,7 @@ def main():
                             {"arquivo": nome_arquivo, "remetente": mascarar_email(remetente), "status": "erro", "resumo": str(e)}
                         )
                         dados["total_erros"] += 1
+                        erros_msg += 1
                         erros_para_alerta.append({
                             "arquivo": nome_arquivo,
                             "remetente": remetente,
@@ -262,7 +285,11 @@ def main():
             if houve_pdf and anexos_processados:
                 enviar_resposta(email_addr, senha, msg, anexos_processados, assunto_resp, corpo_resp)
 
-            imap.store(msg_id, "+FLAGS", "\\Seen")
+            if anexos_processados or erros_msg:
+                imap.store(msg_id, "+FLAGS", "\\Seen")
+            else:
+                # nenhum PDF de fatura Volvo: nao responde e deixa o e-mail como nao lido
+                imap.store(msg_id, "-FLAGS", "\\Seen")
 
     imap.logout()
 
