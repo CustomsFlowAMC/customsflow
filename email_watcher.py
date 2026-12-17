@@ -108,8 +108,15 @@ def enviar_resposta(email_addr, senha, msg_original, arquivos_processados, assun
     remetente_original = parseaddr(msg_original.get("From"))[1]
     resposta["From"] = email_addr
     resposta["To"] = remetente_original
-    assunto_orig = msg_original.get("Subject", "")
-    resposta["Subject"] = f"Re: {assunto_orig}" if assunto_orig else assunto_resp
+    assunto_orig = msg_original.get("Subject", "") or ""
+    try:
+        from email.header import decode_header, make_header
+        assunto_orig = str(make_header(decode_header(str(assunto_orig))))
+    except Exception:
+        assunto_orig = str(assunto_orig)
+    # assuntos longos chegam "dobrados" em varias linhas; header nao aceita \r ou \n
+    assunto_orig = " ".join(assunto_orig.split())
+    resposta["Subject"] = f"Re: {assunto_orig}" if assunto_orig else " ".join(str(assunto_resp).split())
 
     message_id = msg_original.get("Message-ID")
     if message_id:
