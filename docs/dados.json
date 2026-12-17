@@ -1,7 +1,24 @@
 {
-  "total_processadas": 252,
+  "total_processadas": 254,
   "total_erros": 4,
   "execucoes": [
+    {
+      "data_hora": "2026-12-17 19:39:48 UTC",
+      "processadas": [
+        {
+          "arquivo": "FECHAMENTO-exportacao1922497.pdf",
+          "remetente": "l***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: OUTRO (remocao simples); 3 pagina(s); !! campo 'Country of Export' NAO encontrado"
+        },
+        {
+          "arquivo": "FECHAMENTO-exportacao1921638.pdf",
+          "remetente": "l***@pinho.com.br",
+          "status": "ok",
+          "resumo": "destino: OUTRO (remocao simples); 3 pagina(s); !! campo 'Country of Export' NAO encontrado"
+        }
+      ]
+    },
     {
       "data_hora": "2026-12-16 13:39:47 UTC",
       "processadas": [
