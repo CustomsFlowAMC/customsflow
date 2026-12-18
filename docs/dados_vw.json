@@ -1,8 +1,19 @@
 {
- "total_conferencias": 29,
+ "total_conferencias": 30,
  "total_erros": 34,
  "total_alertas": 66,
  "execucoes": [
+  {
+   "data_hora": "2026-12-18T15:48:12.184808-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check BL x Fatura - Equador",
+     "remetente": "fb***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
   {
    "data_hora": "2026-12-17T17:23:25.514810-03:00",
    "processadas": [
@@ -323,5 +334,5 @@
    ]
   }
  ],
- "atualizado": "2026-12-17T17:23:26.599664-03:00"
+ "atualizado": "2026-12-18T15:48:12.568983-03:00"
 }
