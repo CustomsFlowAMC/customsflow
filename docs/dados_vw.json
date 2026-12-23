@@ -1,8 +1,30 @@
 {
- "total_conferencias": 32,
- "total_erros": 36,
- "total_alertas": 69,
+ "total_conferencias": 34,
+ "total_erros": 38,
+ "total_alertas": 73,
  "execucoes": [
+  {
+   "data_hora": "2026-12-23T14:08:48.955991-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - MEXICO",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-23T14:08:45.548485-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - ARGENTINA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
   {
    "data_hora": "2026-12-21T09:43:17.841396-03:00",
    "processadas": [
@@ -356,5 +378,5 @@
    ]
   }
  ],
- "atualizado": "2026-12-21T09:43:18.313256-03:00"
+ "atualizado": "2026-12-23T14:08:49.576959-03:00"
 }
