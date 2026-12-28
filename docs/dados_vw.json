@@ -1,8 +1,19 @@
 {
- "total_conferencias": 38,
- "total_erros": 39,
- "total_alertas": 83,
+ "total_conferencias": 39,
+ "total_erros": 40,
+ "total_alertas": 87,
  "execucoes": [
+  {
+   "data_hora": "2026-12-28T17:39:00.767056-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check CKD - SI x Fatura - ARGENTINA",
+     "remetente": "ck***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
   {
    "data_hora": "2026-12-28T16:33:29.566227-03:00",
    "processadas": [
@@ -422,5 +433,5 @@
    ]
   }
  ],
- "atualizado": "2026-12-28T16:33:29.939527-03:00"
+ "atualizado": "2026-12-28T17:39:01.251881-03:00"
 }
