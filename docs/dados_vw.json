@@ -1,8 +1,52 @@
 {
- "total_conferencias": 34,
- "total_erros": 38,
- "total_alertas": 73,
+ "total_conferencias": 38,
+ "total_erros": 39,
+ "total_alertas": 83,
  "execucoes": [
+  {
+   "data_hora": "2026-12-28T16:33:29.566227-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check CKD - SI x Fatura - SOUTH AFRICA",
+     "remetente": "ck***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 3 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-28T16:33:25.985280-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check CKD - SI x Fatura - MEXICO",
+     "remetente": "ck***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 3 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-28T16:33:23.407867-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check CKD - SI x Fatura - MEXICO",
+     "remetente": "ck***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-28T16:33:20.648986-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check CKD - SI x Fatura - ARGENTINA",
+     "remetente": "ck***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
   {
    "data_hora": "2026-12-23T14:08:48.955991-03:00",
    "processadas": [
@@ -378,5 +422,5 @@
    ]
   }
  ],
- "atualizado": "2026-12-23T14:08:49.576959-03:00"
+ "atualizado": "2026-12-28T16:33:29.939527-03:00"
 }
