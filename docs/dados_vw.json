@@ -1,8 +1,107 @@
 {
- "total_conferencias": 39,
- "total_erros": 40,
- "total_alertas": 87,
+ "total_conferencias": 48,
+ "total_erros": 43,
+ "total_alertas": 108,
  "execucoes": [
+  {
+   "data_hora": "2026-12-29T15:29:20.656769-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - COLOMBIA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 0 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:19.652466-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - ECUADOR",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 3 alerta(s) - parcial"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:18.725502-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - EL SALVADOR",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:17.845876-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - COSTA RICA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 1 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:07.613557-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - ARGENTINA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 1 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:06.676068-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - GERMANY",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 4 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:05.575867-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - SOUTH AFRICA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "1 erro(s), 1 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:04.242429-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - CANADA",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 6 alerta(s)"
+    }
+   ]
+  },
+  {
+   "data_hora": "2026-12-29T15:29:03.295016-03:00",
+   "processadas": [
+    {
+     "arquivo": "Double check P&A - SI x Fatura - CHILE",
+     "remetente": "pe***@volkswagen.com.br",
+     "status": "ok",
+     "resumo": "0 erro(s), 1 alerta(s)"
+    }
+   ]
+  },
   {
    "data_hora": "2026-12-28T17:39:00.767056-03:00",
    "processadas": [
@@ -433,5 +532,5 @@
    ]
   }
  ],
- "atualizado": "2026-12-28T17:39:01.251881-03:00"
+ "atualizado": "2026-12-29T15:29:21.992727-03:00"
 }
